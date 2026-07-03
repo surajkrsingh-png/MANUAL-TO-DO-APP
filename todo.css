@@ -1,0 +1,84 @@
+*{
+    margin: 0;
+    text-align: center;
+    /* background-color: #FB6F92; */
+
+    background-size: cover;
+}
+body{
+    height: 100vw;
+        background: linear-gradient(-45deg, #0f0c29 , #302b63 , #3c3cec , #0000ff);
+        background-size: 400% 400%;
+        animation: gradientmove 5s ease infinite;
+}
+@keyframes gradientmove{
+    0%{
+        background-position: 0% 50%;
+    }
+    50%{
+        background-position: 100% 50%;
+    }
+    100%{
+        background-position: 0% 50%;
+    }
+}
+ul{
+    list-style-type: none;
+}
+h1{
+    /* border: 0.5px solid black; */
+    border-radius: 1rem;
+    border : 2px solid ;
+    border-image: linear-gradient(to bottom, #17aa37, #e61212);
+    padding: 0.5rem;
+    margin: 1rem auto;
+    width: 50%;
+    background: linear-gradient(to bottom, #9e17aa, #4172cc);
+    animation: floating 5s linear infinite;
+}
+
+@keyframes floating{
+   0%,100%{
+    /* filter: hue-rotate(0deg); */
+    transform: translateY(0);
+   }
+   20%{
+    /* filter: hue-rotate(360deg); */
+    transform: translate(-15px);
+   }
+}
+
+input{
+    width: 30%;
+    height: 2rem;
+    margin: 1rem 1rem;
+    border-radius: 0.5rem;
+    color: rgb(0, 240, 60);
+    color: white;
+    background: linear-gradient(to bottom, #9e17aa, #4172cc);
+}
+input::placeholder{
+    color: white;
+    font-size: 1.3rem;
+}
+
+ul li{
+    margin: 1rem auto;
+    width: 20%;
+    background: linear-gradient(to bottom, #9e17aa, #4172cc);
+    border-radius: 0.5rem;
+    padding: 0.5rem;
+    color: white;
+    font-size: 1.2rem;
+}
+button{
+    border-radius: 0.5rem;
+    padding: 0.5rem;
+    margin-left: 1rem;
+    background: linear-gradient(to bottom, #f8f409, #665c02);
+    color: white;
+    text-transform: uppercase;
+}
+button:hover{
+transform: scale(1.2);
+}
